@@ -47,7 +47,7 @@ export const sender = {
 
 export const tribute = {
   kicker: 'From a father to his son',
-  script: 'Happy Birthday',
+  pretitle: 'Happy 20th Birthday',
   tagline:
     'Twenty years of joy, countless reasons to be proud, and a lifetime of blessings ahead.',
   photos: [
@@ -67,11 +67,11 @@ export const tribute = {
   letterTitle: 'A note from your father',
   greeting: 'My dear Karthik,',
   paragraphs: [
-    'Happy 20th birthday, my dear son! Today my heart is overflowing with joy and gratitude as I look at the wonderful young man you have become.',
-    'I am so very proud of everything you have done till now — your hard work, your dedication, your courage, and the kindness you carry in your heart. Every step you have taken has made me prouder than you can imagine.',
-    'As you enter this new decade of your life, I want you to know that I am always standing beside you. I am very much sure that you will do well in the future, chase every dream with confidence, and reach heights that will make us all smile.',
-    'Keep learning, keep growing, and keep being the wonderful person you are. May this birthday bring you good health, endless happiness, and success in every path you choose.',
-    'Wishing you a very happy 20th birthday, Karthik. You are my pride, my joy, and my greatest blessing.',
+    'Happy 20th birthday, my son! I can’t tell you how happy I am today. Looking at you, I still remember the little boy who used to hold my hand wherever we went, and now you have grown into such a fine young man. Where did all these years go?',
+    'I want you to know that I am really, really proud of you. Everything you have done till now, the way you have worked hard, the way you have handled every situation, and the kind heart you have kept through it all, makes me proud every single day. I may not say it much, but I notice everything, and I am so proud of you.',
+    'As you step into your twenties, don’t be afraid of anything. Do your work with honesty, chase your dreams with courage, and keep learning from everything life gives you. I am very sure that you will do well in the future and make us all proud. Whatever path you choose, give it your whole heart, and remember that I am always there for you, no matter what.',
+    'Take care of your health, stay happy, and keep that smile on your face. May God bless you with a long, healthy and successful life. That is my only wish for you today and always.',
+    'Happy 20th birthday once again, Karthik. You are my pride, my joy and my greatest blessing.',
   ],
   closing: 'With all my love and blessings,',
   signatureRole: 'Your Father',

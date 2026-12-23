@@ -7,22 +7,29 @@ const BirthdayPage = () => (
       <header className="birthday-hero">
         <p className="birthday-hero__kicker">
           <span className="birthday-hero__rule" aria-hidden="true" />
-          {tribute.kicker}
+          From {sender.name} to {person.name}
           <span className="birthday-hero__rule" aria-hidden="true" />
         </p>
 
-        <p className="birthday-hero__script">{tribute.script}</p>
+        <p className="birthday-hero__pretitle">{tribute.pretitle}</p>
         <h1 className="birthday-hero__name">{person.name}</h1>
 
-        <div className="birthday-hero__meta">
-          <span className="birthday-hero__age" aria-label={`${person.age} years old`}>
-            {person.age}
-          </span>
-          <span className="birthday-hero__meta-text">
-            <span className="birthday-hero__date">{person.birthday}</span>
-            <span className="birthday-hero__occasion">Twentieth Birthday</span>
-          </span>
+        <div className="birthday-hero__flourish" aria-hidden="true">
+          <span />
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path
+              fill="currentColor"
+              d="M12 2.6l2.5 5.4 5.9.7-4.4 4 1.2 5.8L12 15.6l-5.2 2.9 1.2-5.8-4.4-4 5.9-.7z"
+            />
+          </svg>
+          <span />
         </div>
+
+        <p className="birthday-hero__meta">
+          <span className="birthday-hero__date">{person.birthday}</span>
+          <span className="birthday-hero__dot" aria-hidden="true">·</span>
+          <span className="birthday-hero__occasion">{person.age}th Birthday</span>
+        </p>
 
         <p className="birthday-hero__tagline">{tribute.tagline}</p>
       </header>
